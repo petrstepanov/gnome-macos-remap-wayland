@@ -60,17 +60,18 @@ keymap:
       Ctrl-F: Shift-Super-F
   - name: Terminal and Console interrupt
     application:
-      only: [org.gnome.Terminal, org.gnome.Console, org.gnome.Ptyxis]
+      only: [org.gnome.Terminal, org.gnome.Console, org.gnome.Ptyxis, com.mitchellh.ghostty]
     remap:
       Super-C: Ctrl-C
   - name: Terminal and Console - make Ctrl work in `nano` editor # keycombiner.com/collections/nano/
     application:
-      only: [org.gnome.Terminal, org.gnome.Console, org.gnome.Ptyxis]
+      only: [org.gnome.Terminal, org.gnome.Console, org.gnome.Ptyxis, com.mitchellh.ghostty]
     remap:
       Super-Q: Ctrl-Q # Interferes with GNOME close window - not sure how to work around
       Super-W: Ctrl-W
       Super-E: Ctrl-E
       Super-E: Ctrl-R
+      Super-R: Ctrl-R
       Super-T: Ctrl-T
       Super-Y: Ctrl-Y
       Super-U: Ctrl-U
@@ -98,7 +99,7 @@ keymap:
       Super-KEY_SLASH: Ctrl-KEY_SLASH
   - name: Console and Ptyxis shortcuts
     application:
-      only: [org.gnome.Console, org.gnome.Ptyxis]
+      only: [org.gnome.Console, org.gnome.Ptyxis, com.mitchellh.ghostty]
     remap:
       Ctrl-C: Ctrl-Shift-C # Copy text
       Ctrl-V: Ctrl-Shift-V # Paste text
